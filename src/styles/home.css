@@ -310,6 +310,11 @@ h1 { font-size: clamp(72px, 7.3vw, 112px); line-height: 1.02; hyphens: none; }
 }
 @media (max-width: 390px) { .opening { --hero-gutter: 20px; } }
 
+@media (min-width: 1101px) {
+  .opening:lang(en) h1 { font-size: clamp(60px, 5.3vw, 88px); }
+  .opening:lang(en) .hero-description { max-width: 44ch; }
+}
+
 /* Longer translated promises keep whole words and leave the artwork clear of the copy. */
 .opening:lang(es) h1 { font-size: clamp(44px, 6vw, 88px); }
 .opening:lang(de) h1, .opening:lang(fr) h1, .opening:lang(ru) h1,

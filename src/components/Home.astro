@@ -32,17 +32,17 @@ const capabilities = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content={t("meta.neohaskell-is-an-ai-first-language-and-framework-build-")} />
+    <meta name="description" content={t("meta.description")} />
     <meta name="theme-color" content="#1c062d" />
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href={asset('/logo.svg')} />
     <link rel="preload" href={asset('/fonts/sansation.woff2')} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={asset('/fonts/manrope.woff2')} as="font" type="font/woff2" crossorigin />
-    <meta property="og:title" content={t("home.neohaskell-build-with-ai-keep-control")} />
-    <meta property="og:description" content={t("meta.an-ai-first-language-and-framework-with-pure-business-l")} />
+    <meta property="og:title" content={t("home.page-title")} />
+    <meta property="og:description" content={t("meta.social-description")} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
-    <title>{t("home.neohaskell-build-with-ai-keep-control")}</title>
+    <title>{t("home.page-title")}</title>
     <script is:inline>
       (() => {
         let preference;
@@ -72,8 +72,8 @@ const capabilities = [
       <main id="main">
         <section class="opening" aria-labelledby="headline">
           <div class="hero-copy">
-            <h1 id="headline" set:html={t("home.build-with-ai-keep-control")} />
-            <p class="hero-description" set:html={t("home.an-ai-first-language-and-framework-for-turning-your-ide")} />
+            <h1 id="headline" set:html={t("home.hero-title")} />
+            <p class="hero-description" set:html={t("home.hero-description")} />
             <div class="hero-actions"><a href={path("/introduction/")} class="primary-link">{t("home.explore-the-docs")}<Arrow /></a><a href="#framework" class="secondary-link">{t("home.see-what-s-included")}</a></div>
           </div>
           <HeroArtwork />
