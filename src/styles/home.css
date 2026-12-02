@@ -69,11 +69,12 @@ p { color: var(--muted); }
 .moon-icon { display: none; }
 :root[data-theme=light] .moon-icon { display: block; }
 :root[data-theme=light] .sun-icon { display: none; }
-.primary-link { display: inline-flex; align-items: center; justify-content: center; gap: 24px; min-height: 52px; padding: 12px 20px; border-radius: 8px; background: var(--action-face); color: var(--action-ink); font-size: 18px; font-weight: 500; text-decoration: none; line-height: 1.5; transition: background-color 160ms var(--ease); }
+.primary-link, .secondary-link { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 20px; border-radius: 8px; font-size: 18px; font-weight: 500; text-decoration: none; line-height: 1.5; transition: background-color 160ms var(--ease); }
+.primary-link { gap: 24px; background: var(--action-face); color: var(--action-ink); }
 .primary-link:hover { background: color-mix(in srgb, var(--action-face) 90%, var(--action-ink)); }
 .primary-link svg, .text-link svg { width: 18px; height: 18px; flex-shrink: 0; }
-.secondary-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; text-decoration-color: var(--line); }
-.secondary-link:hover { color: var(--accent); }
+.secondary-link { border: 1px solid var(--line); background: var(--field); color: var(--ink); }
+.secondary-link:hover { background: color-mix(in srgb, var(--field) 90%, var(--ink)); }
 .text-link { display: inline-flex; gap: 12px; align-items: center; color: var(--accent); font-size: 18px; font-weight: 500; text-decoration: none; min-height: 44px; }
 .text-link:hover { text-decoration: underline; }
 .feature-icon { flex-shrink: 0; }
